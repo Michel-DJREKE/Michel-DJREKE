@@ -1,7 +1,7 @@
 <h1 align="center">👋 Salut, je suis <span style="color:#f06292;">Michel DJREKE</span></h1>
 
 <h3 align="center">
-🚀 Front-end Developer | 🎨 UI/UX Designer | ⚙️ SaaS & Desktop App Builder | 🌍 Product Engineer
+🚀 Full-stack Developer | 🎨 UI/UX Designer | ⚙️ SaaS & Desktop App Builder | 🌍 Product Engineer
 </h3>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Status-Active%20Builder-brightgreen?style=flat&logo=vercel" />
   <img src="https://img.shields.io/badge/Focus-SaaS%20%26%20Products-blue?style=flat&logo=producthunt" />
   <img src="https://img.shields.io/badge/Code-React-blue?logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Framework-Nuxt.js-00DC82?logo=nuxtdotjs&logoColor=white" alt="Nuxt.js" />
+  <img src="https://img.shields.io/badge/Backend-NestJS-E0234E?logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/Desktop-Electron-47848F?logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/Design-Figma-orange?logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Database-PostgreSQL-blue?logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -19,7 +19,7 @@
 
 ## 🚀 À propos de moi
 
-Je suis **Front-end Developer & UI/UX Designer**, passionné par la création de **produits digitaux modernes, scalables et orientés utilisateur**.
+Je suis **Full-stack Developer & UI/UX Designer**, passionné par la création de **produits digitaux modernes, scalables et orientés utilisateur**.
 
 Je transforme des idées en :
 
@@ -29,13 +29,14 @@ Je transforme des idées en :
 * 🚀 Produits SaaS évolutifs
 * 🌍 Solutions digitales orientées impact
 
-💡 Aujourd’hui, je me positionne comme un **Product Builder**, avec une vision tournée vers l’**international**.
+💡 Aujourd'hui, je me positionne comme un **Product Builder**, avec une vision tournée vers l'**international**.
 
 ---
 
 ## 🧠 Ce que je fais
 
-* 🧩 Développement d'applications web modernes (React / TypeScript / Nuxt.js)
+* 🧩 Développement d'applications web modernes (React / Vite / TypeScript)
+* ⚙️ Développement d'API robustes avec NestJS
 * 🖥️ Développement d'applications desktop avec Electron
 * 🎨 UI/UX Design & Design Systems (Figma)
 * 🚀 Construction de MVP SaaS
@@ -50,12 +51,10 @@ Je transforme des idées en :
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=reactquery&logoColor=white"/>
   <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Shadcn%2FUI-000000?style=for-the-badge"/>
 </p>
 
@@ -68,8 +67,9 @@ Je transforme des idées en :
 ### ⚙️ Back-end & Database
 
 <p>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge"/>
@@ -88,7 +88,7 @@ Je transforme des idées en :
 
 ## 🌍 Vision
 
-**Front-end Developer → Product Builder → SaaS Engineer → Global Builder 🌍**
+**Front-end Developer → Full-stack Developer → SaaS Engineer → Global Builder 🌍**
 
 🎯 Objectif :
 Créer des produits digitaux et des applications desktop utilisés à l'échelle internationale.
